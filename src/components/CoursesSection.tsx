@@ -62,7 +62,7 @@ const CoursesSection = () => {
           </p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
           {camps.map((camp, index) => (
             <div 
               key={index}
@@ -91,7 +91,7 @@ const CoursesSection = () => {
                 <p className="text-sm leading-relaxed text-muted-foreground mb-4">
                   {camp.description}
                 </p>
-                <Button className="mt-auto self-start rounded-full bg-accent text-accent-foreground hover:bg-accent/90 shadow-sm" asChild>
+                <Button className="mt-auto self-start lg:self-center rounded-full bg-accent text-accent-foreground hover:bg-accent/90 shadow-sm" asChild>
                   <Link to={camp.link}>
                     Vezi Detalii
                   </Link>
